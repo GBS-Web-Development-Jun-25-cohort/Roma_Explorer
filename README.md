@@ -3,7 +3,7 @@
 A responsive, mobile-first front-end city guide website for **Rome, Italy**, developed using semantic **HTML5**, external **CSS3**, and pure **Vanilla JavaScript (DOM manipulation only)**.
 
 ## GitHub Repository
-*(https://github.com/GBS-Web-Development-Jun-25-cohort/Roma_Explorer.git)
+*https://github.com/GBS-Web-Development-Jun-25-cohort/Roma_Explorer.git
 
 ## Project Folder Structure
 * `pages/` — `index.html`, `attractions.html`, `favourites.html`, `about.html`, `contact.html`
