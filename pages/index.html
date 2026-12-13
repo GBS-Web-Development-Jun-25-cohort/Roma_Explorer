@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Discover the 12 wonders of Rome with Iulian F Roma_Explorer City Guide." />
+  <meta name="author" content="Iulian Fodor" />
+  <title>Iulian Fodor Roma Explorer-Home</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">Iulian Fodor</span>
+        <span>Roma<strong> Explorer</strong></span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-menu">
+        Menu
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="attractions.html">Attractions (12)</a></li>
+          <li><a href="favourites.html">My Places <span class="fav-count">0</span></a></li>
+          <li><a href="about.html">About Rome</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><button type="button" class="theme-btn" id="theme-btn">Daylight Mode</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-banner">
+      <div class="container">
+        <div class="hero-box">
+          <div class="hero-top">
+            <h1>Roma Explorer</h1>
+            <p>Experience the 12 Wonders of the Eternal City</p>
+            <div class="hero-curator">Curated by <strong>Iulian Fodor</strong></div>
+            <div class="hero-actions">
+              <a href="attractions.html" class="btn btn-primary">Explore All 12 Attractions</a>
+              <a href="favourites.html" class="btn btn-outline">My Places <span class="fav-count">0</span></a>
+            </div>
+          </div>
+          <div class="hero-collage" id="hero-collage"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <h2>Featured Roman Highlights</h2>
+            <p style="color: var(--text-muted);">Six iconic landmarks and museums to start your visit to Rome.</p>
+          </div>
+          <a href="attractions.html" class="btn btn-outline">View All 12 Places</a>
+        </div>
+        <div class="cards-grid" id="featured-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p><strong>Iulian Fodor - Roma Explorer City Guide</strong> | CPU4104-20C Web Development</p>
+      <p>Images sourced from Wikimedia Commons (CC BY-SA / Public Domain)</p>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="detail-modal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close details">&times;</button>
+      <div class="modal-img-wrap">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <div class="card-top-row">
+          <span class="category-tag" id="modal-category"></span>
+          <span class="area-text" id="modal-area"></span>
+        </div>
+        <h2 id="modal-title"></h2>
+        <p id="modal-desc"></p>
+        <div class="modal-info-grid">
+          <div class="info-item"><span>Opening Hours</span><strong id="modal-hours"></strong></div>
+          <div class="info-item"><span>Ticket Price</span><strong id="modal-ticket"></strong></div>
+          <div class="info-item"><span>Best Time to Visit</span><strong id="modal-time"></strong></div>
+          <div class="info-item"><span>Metro / Bus</span><strong id="modal-transit"></strong></div>
+        </div>
+        <div class="tip-banner"><strong>Visitor Tip:</strong> <span id="modal-tip"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learn about Rome's history, food, and visitor tips." />
+  <meta name="author" content="Iulian F" />
+  <title>Iulian F Roma_Explorer - About Rome</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">IULIAN F</span>
+        <span>Roma_<strong>Explorer</strong> City Guide</span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-menu">
+        Menu
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="attractions.html">Attractions (12)</a></li>
+          <li><a href="favourites.html">My Places <span class="fav-count">0</span></a></li>
+          <li><a href="about.html" class="active" aria-current="page">About Rome</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><button type="button" class="theme-btn" id="theme-btn">Daylight Mode</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>About Rome</h1>
+        <p>Discover what makes Italy's capital one of the most historic and vibrant cities in the world.</p>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container two-col-grid">
+        <article class="panel-card">
+          <h2>History &amp; Architecture</h2>
+          <p>Founded over 2,700 years ago along the Tiber River, Rome blends ancient Imperial ruins with Renaissance churches and Baroque public squares.</p>
+          <p>Visitors can walk between the Colosseum, the Pantheon, Piazza Navona, and Vatican City within a single afternoon.</p>
+        </article>
+
+        <article class="panel-card">
+          <h2>Helpful Tips for Tourists</h2>
+          <ul>
+            <li><strong>Book Ahead:</strong> Reserve timed tickets online for the Colosseum, Vatican Museums, and Galleria Borghese.</li>
+            <li><strong>Public Transport:</strong> Tap any contactless bank card on Rome Metro lines and buses for a 1.50 EUR ticket.</li>
+            <li><strong>Free Drinking Water:</strong> Refill your water bottle at Rome's public stone fountains (nasoni).</li>
+            <li><strong>Church Dress Code:</strong> Cover shoulders and knees before entering St. Peter's Basilica or local churches.</li>
+          </ul>
+        </article>
+
+        <article class="panel-card">
+          <h2>Traditional Roman Food</h2>
+          <p>Rome is famous for its four classic pasta dishes: Carbonara, Cacio e Pepe, Amatriciana, and Alla Gricia, as well as fried suppli rice balls and artisan gelato.</p>
+        </article>
+
+        <article class="panel-card">
+          <h2>Project Overview</h2>
+          <p>This website was created by Iulian F for the CPU4104-20C Web Development module using semantic HTML5, mobile-first CSS3, and vanilla JavaScript DOM manipulation.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p><strong>Iulian F Roma_Explorer City Guide</strong> | CPU4104-20C Web Development</p>
+      <p>Images sourced from Wikimedia Commons (CC BY-SA / Public Domain)</p>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="detail-modal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close details">&times;</button>
+      <div class="modal-img-wrap">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <div class="card-top-row">
+          <span class="category-tag" id="modal-category"></span>
+          <span class="area-text" id="modal-area"></span>
+        </div>
+        <h2 id="modal-title"></h2>
+        <p id="modal-desc"></p>
+        <div class="modal-info-grid">
+          <div class="info-item"><span>Opening Hours</span><strong id="modal-hours"></strong></div>
+          <div class="info-item"><span>Ticket Price</span><strong id="modal-ticket"></strong></div>
+          <div class="info-item"><span>Best Time to Visit</span><strong id="modal-time"></strong></div>
+          <div class="info-item"><span>Metro / Bus</span><strong id="modal-transit"></strong></div>
+        </div>
+        <div class="tip-banner"><strong>Visitor Tip:</strong> <span id="modal-tip"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
